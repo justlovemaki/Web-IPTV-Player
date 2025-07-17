@@ -1,0 +1,17 @@
+{
+  "name": "全能IPTV播放器",
+  "short_name": "iptv",
+  "description": "一个功能强大的IPTV播放器，支持M3U, M3U8, FLV, MP4等格式。",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#1e293b",
+  "theme_color": "#2563eb",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/images/icon192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ]
+}
